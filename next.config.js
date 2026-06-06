@@ -6,7 +6,7 @@ const nextConfig = {
   },
   output: "export",
   trailingSlash: true,
-  basePath: "/portfolio",        // ← replace with your exact GitHub repo name
+  basePath: "/portfolio",
   images: {
     unoptimized: true,
   },
